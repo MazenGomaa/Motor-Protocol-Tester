@@ -1,0 +1,8 @@
+.pio/
+.vscode/
+.claude/
+.superpowers/
+src/wifi_credentials.h
+dev/
+/CLAUDE.md
+URGENT.md
