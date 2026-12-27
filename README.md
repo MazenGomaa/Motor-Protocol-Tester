@@ -1,3 +1,5 @@
+> **Note:** This is a vibe coded project and was built by Claude Code, working iteratively with the project owner across design, implementation, review, testing, and fixes, feel free to add your own tests and verification, open issues or reuse.
+
 # All-in-One Motor Tester
 
 A handheld/benchtop ESP32 tool for driving and characterizing servos,
